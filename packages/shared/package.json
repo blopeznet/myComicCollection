@@ -1,0 +1,23 @@
+{
+  "name": "@mycollection/shared",
+  "version": "3.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Código común del CMS y del kiosko: motor de búsqueda, adaptador del catálogo, iconos e imágenes.",
+  "exports": {
+    ".": "./src/index.js",
+    "./search": "./src/search.js",
+    "./collection": "./src/collection.js",
+    "./fixtures": "./src/fixtures.js",
+    "./Icon.vue": "./src/components/Icon.vue"
+  },
+  "peerDependencies": {
+    "vue": "^3.5.0"
+  },
+  "scripts": {
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "vitest": "^3.2.0"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "mycollection",
+  "version": "4.0.0",
+  "private": true,
+  "description": "Mi Comicteca: gestor local de cómics (Tauri) y visor web estático cifrado (Vue 3 + Vite).",
+  "type": "module",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev:kiosk": "npm run dev -w @mycollection/kiosk",
+    "build": "npm run build -w @mycollection/kiosk",
+    "test": "npm test --workspaces --if-present && npm run test:repo",
+    "test:repo": "node --test tests/*.test.js"
+  }
+}

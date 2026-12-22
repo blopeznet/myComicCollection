@@ -1,0 +1,8 @@
+{
+  "name": "@mycollection/db",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Migraciones SQLite de la app de gestión (las aplica el core Rust).",
+  "scripts": { "test": "node --test test/*.test.js" }
+}

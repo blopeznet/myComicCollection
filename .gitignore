@@ -1,0 +1,36 @@
+# Sistema
+.DS_Store
+
+# SECRETOS: nunca al repositorio
+.env
+.env.*
+!.env.example
+.claude/settings.local.json
+
+# Dependencias y builds (se regeneran)
+node_modules/
+dist/
+*.log
+.vite/
+coverage/
+script/.venv/
+__pycache__/
+*.pyc
+
+# TODOS los datos generados son personales/regenerables: nunca se publican.
+# (Para probar sin datos reales: ./run.sh demo)
+data/*
+!data/.gitkeep
+
+kiosk-dist/
+
+# Biblioteca cifrada («Copiar a la web»): portadas con copyright, y el historial de git no olvida
+apps/kiosk/public/library/
+
+# Copias de seguridad y bases de datos (incluyen las claves de los usuarios)
+*.tgz
+*.db
+*.db-*
+*.sqlite*
+
+bundle/

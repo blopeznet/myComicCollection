@@ -1,0 +1,15 @@
+{
+  "name": "@mycollection/contracts",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Contrato del bundle/ y del sitio cifrado que comparten la app de gestión y el kiosko.",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": { "types": "./src/index.d.ts" },
+    "./crypto": "./src/crypto.js",
+    "./schema/*": "./schema/*"
+  },
+  "scripts": { "test": "node --test test/*.test.js" },
+  "devDependencies": { "ajv": "^8.17.0" }
+}

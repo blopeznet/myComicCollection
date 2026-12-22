@@ -1,0 +1,61 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "uid",
+    "items"
+  ],
+  "properties": {
+    "uid": {
+      "type": "string",
+      "pattern": "^(wk|man):.+"
+    },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "uid",
+          "number",
+          "title",
+          "cover",
+          "owned"
+        ],
+        "properties": {
+          "uid": {
+            "type": "string",
+            "pattern": "^(wkc|man):.+"
+          },
+          "number": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "title": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "cover": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "owned": {
+            "type": "boolean"
+          }
+        }
+      }
+    }
+  }
+}
