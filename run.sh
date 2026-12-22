@@ -117,7 +117,10 @@ cmd_publish() {
   git -C "$tmp" init -q
   git -C "$tmp" -c core.excludesFile=/dev/null add -A
   TZ=UTC git -C "$tmp" -c user.name="$name" -c user.email="$email" -c commit.gpgsign=false commit -q -m "Publica la web"
-  git -C "$tmp" push -f "$url" HEAD:refs/heads/gh-pages
+  # Búfer grande: con el de por defecto, GitHub corta con HTTP 401 las subidas de decenas de MB.
+  if ! git -C "$tmp" -c http.postBuffer=524288000 push -f "$url" HEAD:refs/heads/gh-pages; then
+    rm -rf "$tmp"; echo "✘ No se pudo publicar." >&2; return 1
+  fi
   rm -rf "$tmp"
   echo "✔ Publicado. La primera vez: en GitHub, Settings → Pages → Deploy from a branch → gh-pages / (root)."
 }
