@@ -2,6 +2,8 @@
 
 > Proyecto personal sin ánimo de lucro, hecho por interés en la programación. Sin relación con Whakoom ni con ninguna editorial.
 
+**Live demo: <https://blopeznet.github.io/myComicCollection/>**
+
 Catálogo de una colección de cómics: un gestor de escritorio que trabaja en tu máquina y una web estática cifrada para verla.
 
 - **Scraper (Python)**: baja tu colección de [Whakoom](https://www.whakoom.com) a `data/`, con las portadas en WebP.
